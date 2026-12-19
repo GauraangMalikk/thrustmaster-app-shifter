@@ -115,6 +115,14 @@ It stops the helper and removes it, its login item and its log. Your `gears.json
 
 This builds the helper and checks it without a shifter and without opening anything: names, folders, links, background links, other buttons, decimal and hex IDs, every settings mistake it catches, `--list`, and the log starting over (21 checks). GitHub Actions runs it on every push.
 
+## More from my desk
+
+- [mac-music-and-sound](https://github.com/GauraangMalikk/mac-music-and-sound): your AirPlay speaker and your Mac, playing as one
+- [streamdeck-nudges](https://github.com/GauraangMalikk/streamdeck-nudges): your Next Track key shows the song, until it’s time for water
+- [streamdeck-mac-brightness](https://github.com/GauraangMalikk/streamdeck-mac-brightness): your MacBook’s real backlight on a Stream Deck+ knob, down to off
+- [streamdeck-window-dials](https://github.com/GauraangMalikk/streamdeck-window-dials): Stream Deck+ knobs for windows, tabs and apps
+- [Capture120](https://github.com/GauraangMalikk/Capture120): play your console on your Mac: sharper, smoother, low lag
+
 ## License
 
 MIT.

@@ -1,0 +1,14 @@
+{
+  "_help": "What each gear opens. \"open\" is an app's name, a folder (~ is your home folder), or a website or other link. \"background\": true opens it without coming to the front. Saved changes apply on the next shift. Check them with: app-shifter --check",
+  "device": { "vendor": "0x044f", "product": "0xb660" },
+  "gears": {
+    "1": { "name": "Safari", "open": "Safari" },
+    "2": { "name": "Finder", "open": "~" },
+    "3": { "name": "Notes", "open": "Notes" },
+    "4": { "name": "Mail", "open": "Mail" },
+    "5": { "name": "Calendar", "open": "Calendar" },
+    "6": { "name": "Messages", "open": "Messages" },
+    "7": { "name": "Terminal", "open": "Terminal" },
+    "R": { "name": "Music", "open": "Music" }
+  }
+}
